@@ -13,7 +13,6 @@
   </p>
 
   <p>
-    <a href="https://bstats.org/plugin/bukkit/mCodes/27942"><img alt="bStats" src="https://img.shields.io/badge/bStats-27942-2F9BE6?style=for-the-badge"></a>
     <a href="https://github.com/miklires/mCodes/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/miklires/mCodes?style=for-the-badge"></a>
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-5382A1?style=for-the-badge">
   </p>
@@ -31,7 +30,7 @@ mCodes provides ready-to-use promo codes and two-sided referral rewards. Limits,
 - Claims every reward transaction before commands run, preventing automatic duplicate delivery after a crash.
 - Lists unresolved reward transactions for explicit staff retry or reconciliation.
 - Runs database work asynchronously and schedules Bukkit operations safely on Paper, Purpur and Folia.
-- Includes English and Russian interfaces, automatic config migration and optional bStats metrics.
+- Includes English and Russian interfaces, and automatic config migration.
 
 ## Quick start
 
@@ -81,7 +80,7 @@ No economy, permissions or external database plugin is required. Reward commands
 
 ## Storage and privacy
 
-Campaigns, redemptions and the recovery journal are stored in `plugins/mCodes/codes.mv.db`. Schema upgrades run automatically. mCodes uses anonymous [bStats metrics](https://bstats.org/plugin/bukkit/mCodes/27942) when `metrics.enabled` is `true`; disable it in the configuration or through the global bStats setting. Codes, UUIDs, player names, addresses, identity hashes and reward contents are never sent to bStats.
+Campaigns, redemptions and the recovery journal are stored in `plugins/mCodes/codes.mv.db`. Schema upgrades run automatically. No usage statistics are transmitted.
 
 ## Build
 

@@ -34,7 +34,3 @@ rewards:
       - "give {player} emerald 3"
     owner-commands:
       - "give {player} emerald 1"
-
-metrics:
-  enabled: true
-  bstats-id: 27942
