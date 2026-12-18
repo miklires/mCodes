@@ -1,10 +1,10 @@
 name: mCodes
 version: ${version}
 main: io.github.miklires.mcodes.MCodesPlugin
-api-version: '26.3'
+api-version: '26.4'
 author: miklires
 description: Transactional promo and referral codes
-folia-supported: true
+folia-supported: false
 libraries: [com.h2database:h2:2.3.232]
 commands:
   code:
